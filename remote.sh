@@ -4,7 +4,7 @@ docker compose -f docker-compose.yml up -d &&
 # and note that docker compose treat the container that has same project name and service name as the same container, regardless of the container name
 
 if false; then
-    cd /Users/maojingwei/baidu/project/ && source common_tools/meta_script.sh custodian2ferragon image-gen remote_docker_compose
+    cd /Users/maojingwei/baidu/project/ && source common_tools/meta_script.sh ferragon image-gen remote_docker_compose
 
     nvidia-smi
 fi
