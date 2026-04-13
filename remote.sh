@@ -5,4 +5,6 @@ docker compose -f docker-compose.yml up -d &&
 
 if false; then
     cd /Users/maojingwei/baidu/project/ && source common_tools/meta_script.sh custodian2ferragon image-gen remote_docker_compose
+
+    nvidia-smi
 fi
